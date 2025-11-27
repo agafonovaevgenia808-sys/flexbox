@@ -1,0 +1,322 @@
+body {
+     background-color:rgb(25, 26, 36);
+     color: aliceblue;
+     box-sizing: border-box;
+}
+
+.contanier {
+     display: flex;
+     border-bottom: solid rgba(41, 44, 67, 0.855) 1px;
+     align-items: center;
+     gap:269px;
+     padding: 15px 100px;
+}
+
+.clickstac {
+    display: flex;
+}
+
+.img {
+     width: 16px;
+     height: 14px;
+}
+
+.textclick {
+     font-size: 13px;
+}
+
+.divli {
+     display: flex;
+     gap:32px
+    
+}
+
+.selection {
+     background-color:rgb(25, 26, 36);
+     color:aliceblue;
+     border:none;
+     font-size: 13px;
+}
+
+.div {
+     font-size: 13px;
+}
+
+.sign {
+     display: flex;
+     gap:17px;
+     align-items:center;
+}
+
+.signin {
+     font-size: 13px;
+  
+}
+
+.signup {
+     border-radius: 8px;
+     padding: 7px 9px;
+     background-color:#5858b8;
+     color:aliceblue;
+     font-size: 13px;
+     outline: none;
+     border: none;
+}
+
+.contanier2 {
+     display: flex;
+     flex-direction: column;
+     align-items:center;
+     gap:16px;
+
+}
+
+.h {
+     font-size: 48px;
+     margin-top: 87px;
+}
+
+.p {
+     font-size: 17px;
+     text-align: center;
+     width: 450px;
+     height: 56px;
+     color:rgb(114, 122, 129);
+}
+
+.contanier3 {
+      margin-top: 330px;
+     display:flex;
+     justify-content:center;
+     gap:42px;
+     margin-right: 102px;
+     margin-left: 102px;
+}
+
+.cart1 {
+     color:aliceblue;
+     display: flex;
+     flex-direction: column;
+     background-color:rgb(21, 22, 30);
+     padding: 13px 24px 32px 24px;
+     border: 1px solid rgb(48, 51, 54);
+     width: 291px;
+}
+
+.text {
+     display: flex;
+     flex-direction: column;
+     gap:11px;
+     padding-bottom: 24px;
+}
+
+.h1 {
+     font-size: 17px;
+}
+
+.p1 {
+     font-size: 13px;
+     color:rgb(103, 110, 116);
+}
+
+.block {
+     display: flex;
+     flex-direction: column;
+     font-size: 14px;
+     color:rgb(103, 110, 116);
+     gap:16px;
+     margin-top: 13px;
+     margin-bottom: 32px;
+}
+
+.icon {
+     display: flex;
+     gap:8px;
+     font-size: 14px;
+}
+
+img {
+     width: 16px;
+     height: 16px;
+}
+
+.pay {
+     display: flex;
+     flex-direction: column;
+     gap:40px;
+     padding-top: 13px ;
+     border-top: 1px dashed #5858b8;
+}
+
+.text2 {
+     display: flex;
+     flex-direction: column;
+     gap: 2px;
+}
+
+.money {
+     font-size: 36px;
+}
+
+.p3 {
+     font-size: 12px;
+     color:rgb(103, 110, 116);
+}
+
+.button2 {
+     border-radius:8px;
+     border:solid 1px #5F6688;
+     background-color:rgb(37, 38, 52);
+     color:rgb(255, 255, 255);
+     padding: 10px 22px ;
+     width: 243px;
+     height: 42px;
+     margin-bottom: 24px;
+}
+
+.button2:hover {
+     background-color: #5858b8;
+} 
+
+.cart2 {
+     color:aliceblue;
+     display: flex;
+     flex-direction: column;
+     background-color:rgb(21, 22, 30);
+     padding: 13px 24px 32px 24px;
+     border: 1px solid rgb(48, 51, 54);
+     width: 291px;
+}
+
+.cart3 {
+     color:aliceblue;
+     display: flex;
+     flex-direction: column;
+     padding: 13px 24px 32px 24px;
+     border: 1px solid rgb(48, 51, 54);
+     width: 291px;
+    
+}
+
+.cart3:hover {
+     background-color: rgb(41, 43, 59);
+}
+
+
+.cart4 {
+     color:aliceblue;
+     background-color:rgb(21, 22, 30);
+     padding: 13px 24px 32px 24px;
+     border: 1px solid rgb(48, 51, 54);
+     width: 291px;
+}
+
+.border {
+     display: flex;
+     margin:  114px 0 auto;
+     gap: 14px;
+     border-radius:100px;
+     border:  1px aliceblue solid;
+     padding: 12px 24px;
+     justify-content: center;
+}
+
+.vector2 {
+     width: 15px;
+     height: 15px;
+}
+
+.p4 { 
+     font-size: 14px;
+}
+
+.BIGBLOCK {
+     margin-top: 111.8px;
+     border-top: solid 1px gray;
+} 
+
+.MINIBLOCK1 {
+     margin: 65px 188px 48.6px 208px;
+     display: flex;
+     gap: 100px;
+}
+
+
+.team {
+     display: flex;
+     gap:13px;
+     flex-direction: column;
+     margin-bottom: 48.6px;
+}
+
+.work {
+     color: #474752;
+     font-size: 14px;
+}
+
+.MINIBLOCK2 {
+     width: 1440px;
+     background-color: #07070c;
+     padding: 32px 198px;
+}
+
+.ulli {
+     display: flex;
+     gap: 135px;
+
+}
+
+.Potential {
+     display: flex;
+     flex-direction: column;
+     margin-top: 32px;
+}
+
+.znachok {
+     display: flex;
+     gap: 5.56px;
+   
+}
+
+.imgC {
+     width: 30.91px ;
+     height: 27.05px;
+}
+
+.wordl {
+     font-size: 23.96px;
+}
+
+
+.p5 {
+     margin-top: 11.8px;
+     width: 324px;
+     color: #474752;
+}
+
+.number {
+     display: flex;
+     gap: 35px;
+     margin-top: 33.8px;
+}
+
+.social {
+     display: flex;
+     gap:16px;
+     margin-top: 33.8px;
+     color: #474752;
+}
+
+.copyrights {
+     margin-top: 52px;
+     padding-top: 13px;
+     gap: 762px;
+     display: flex;
+     border-top: #474752 1px solid;
+     color: #474752;
+}
+
+.terms {
+     display: flex;
+     gap: 24px;
+}
